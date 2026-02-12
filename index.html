@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Comunidade Gamers | Official</title>
+   
+    <link rel="icon" type="image/png" href="Screenshot 2026-02-12 07.00.47.png">
+
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+
+
+    body {
+
+      background-color: #000000;
+
+      color: #ffffff;
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+      text-align: center;
+
+      padding: 50px 10px;
+
+    }
+
+
+
+    h1 {
+
+      color: #ff0000;
+
+      font-size: clamp(32px, 8vw, 56px);
+
+      text-transform: uppercase;
+
+      text-shadow: 3px 3px 15px rgba(255, 0, 0, 0.7);
+
+      margin-bottom: 10px;
+
+    }
+
+
+
+    .subtitle {
+
+      font-size: 20px;
+
+      color: #888;
+
+      margin-bottom: 30px;
+
+    }
+
+
+
+    .main-content {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: center;
+
+      gap: 30px;
+
+      max-width: 1200px;
+
+      margin: 0 auto;
+
+      padding: 20px;
+
+    }
+
+
+
+    .video-side {
+
+      flex: 1.5;
+
+      min-width: 320px;
+
+      max-width: 700px;
+
+    }
+
+
+
+    .video-player {
+
+      border: 4px solid #ff0000;
+
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+
+      width: 100%;
+
+      border-radius: 10px;
+
+    }
+
+
+
+    .info-side {
+
+      flex: 1;
+
+      min-width: 320px;
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 20px;
+
+    }
+
+
+
+    .card {
+
+      background: #111;
+
+      padding: 25px;
+
+      border-radius: 15px;
+
+      border: 1px solid #333;
+
+    }
+
+
+
+    .profile-header {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 15px;
+
+      margin-bottom: 20px;
+
+      text-align: left;
+
+    }
+
+
+
+    .profile-pic {
+
+      width: 90px;
+
+      height: 90px;
+
+      border-radius: 50%;
+
+      border: 3px solid #ff0000;
+
+      background-image: url('perfil.jpeg'); 
+
+      background-size: cover;
+
+      background-position: center;
+
+      box-shadow: 0 0 15px #ff0000;
+
+    }
+
+
+
+    .profile-info h3 { color: #ff0000; font-size: 26px; text-transform: uppercase; }
+
+    .profile-info p { color: #aaa; font-size: 16px; }
+
+
+
+    .goal-section { margin-top: 15px; text-align: left; }
+
+    .goal-bar-bg {
+
+      background: #333;
+
+      height: 22px;
+
+      border-radius: 11px;
+
+      overflow: hidden;
+
+      margin: 10px 0;
+
+    }
+
+    .goal-bar-fill {
+
+      background: #ff0000;
+
+      height: 100%;
+
+      width: 20%;
+
+      box-shadow: 0 0 15px #ff0000;
+
+    }
+
+
+
+    .btn-link {
+
+      padding: 12px 25px;
+
+      background: #ff0000;
+
+      border-radius: 5px;
+
+      font-weight: bold;
+
+      color: white;
+
+      text-decoration: none;
+
+      text-transform: uppercase;
+
+      margin: 10px;
+
+      display: inline-block;
+
+    }
+
+
+
+    .rating { display: flex; justify-content: center; gap: 10px; font-size: 35px; margin-top: 10px; }
+
+    .star { cursor: pointer; color: #333; }
+
+    .star.selected { color: #ff0000; }
+
+    #thanks-message { display: none; color: #22c55e; margin-top: 10px; font-weight: bold; }
+
+
+
+    footer {
+
+      margin-top: 60px;
+
+      padding: 40px;
+
+      border-top: 2px solid #ff0000;
+
+      background: #0a0a0a;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <h1>COMUNIDADE GAMERS</h1>
+
+  <p class="subtitle">O portal oficial do Foda Games</p>
+
+
+
+  <div class="main-content">
+
+    
+
+    <div class="video-side">
+
+      <video class="video-player" controls autoplay muted loop>
+
+        <source src="lv_0_20260211160001.mp4" type="video/mp4">
+
+        Seu navegador não suporta vídeos.
+
+      </video>
+
+      <div style="margin-top: 20px;">
+
+        <a href="https://youtube.com/@fodagames-ak47" target="_blank" class="btn-link">YouTube 🎥</a>
+
+        <a href="https://www.tiktok.com/@foda_games0" target="_blank" class="btn-link">TikTok 📱</a>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="info-side">
+
+      <div class="card">
+
+        <div class="profile-header">
+
+          <div class="profile-pic"></div>
+
+          <div class="profile-info">
+
+            <h3>Foda Games</h3>
+
+            <p>@foda_games0</p>
+
+          </div>
+
+        </div>
+
+        
+
+        <div class="goal-section">
+
+          <p>Seguidores: <strong>200</strong> / 1,000</p>
+
+          <div class="goal-bar-bg">
+
+            <div class="goal-bar-fill"></div>
+
+          </div>
+
+          <p style="font-size: 14px; color: #ff0000; font-weight: bold; text-align: center;">META: 1.000 SEGUIDORES!</p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="card">
+
+        <h3>Avalie o Portal</h3>
+
+        <div class="rating">
+
+          <span class="star" onclick="avaliar(1)">★</span>
+
+          <span class="star" onclick="avaliar(2)">★</span>
+
+          <span class="star" onclick="avaliar(3)">★</span>
+
+          <span class="star" onclick="avaliar(4)">★</span>
+
+          <span class="star" onclick="avaliar(5)">★</span>
+
+        </div>
+
+        <p id="thanks-message">Valeu pelo apoio, Gamer!</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div style="margin-top: 50px;">
+
+    <h2>VÍDEO ESPECIAL 👍</h2>
+
+    <p style="color: #888; margin-top: 10px;">Assista ao vídeo especial acima</p>
+
+  </div>
+
+
+
+  <footer>
+
+    <p>© 2024 Comunidade Gamers. Produzido por FODA GAMES.</p>
+
+  </footer>
+
+
+
+  <script>
+
+    function avaliar(nota) {
+
+      const stars = document.querySelectorAll('.star');
+
+      stars.forEach((star, index) => {
+
+        star.classList.toggle('selected', index < nota);
+
+      });
+
+      document.getElementById('thanks-message').style.display = "block";
+
+    }
+
+  </script>
+
+</body>
+
+</html>
